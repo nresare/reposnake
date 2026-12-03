@@ -1,0 +1,4 @@
+# debug surrealdb call stacks are enormous. Thankfully this only affects debug
+[env]
+RUST_MIN_STACK = "8388608"
+

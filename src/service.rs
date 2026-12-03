@@ -2689,7 +2689,7 @@ mod tests {
                 exp: 4_102_444_800,
                 pipeline,
             },
-            &EncodingKey::from_secret(b"shared-secret"),
+            &EncodingKey::from_secret(b"shared-secret").unwrap(),
         )
         .unwrap()
     }

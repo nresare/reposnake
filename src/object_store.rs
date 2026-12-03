@@ -5,9 +5,9 @@ use crate::config::{ObjectCacheConfig, ObjectStoreBackend, ObjectStoreConfig};
 use crate::error::AppError;
 use anyhow::Context;
 use async_trait::async_trait;
-use filetime::FileTime;
 use sha2::{Digest, Sha256};
 use std::fmt;
+use std::fs::{FileTimes, set_times};
 use std::path::PathBuf;
 use std::sync::Arc;
 use std::sync::atomic::{AtomicU64, Ordering};
@@ -388,10 +388,10 @@ impl ObjectDiskCache {
 
     async fn touch(&self, path: &std::path::Path) {
         let path = path.to_path_buf();
-        if let Err(error) =
-            tokio::task::spawn_blocking(move || filetime::set_file_mtime(path, FileTime::now()))
-                .await
-                .unwrap_or_else(|error| Err(std::io::Error::other(error)))
+        let ft = FileTimes::new().set_modified(SystemTime::now());
+        if let Err(error) = tokio::task::spawn_blocking(move || set_times(path, ft))
+            .await
+            .unwrap_or_else(|error| Err(std::io::Error::other(error)))
         {
             warn!("failed to update cached object recency: {error}");
         }

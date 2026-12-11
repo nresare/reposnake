@@ -39,6 +39,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3019c0b8d883a8a17df3129e417ef463c087807d245e8881a31d583dee1c0519"
 dependencies = [
  "cfg-if",
+ "getrandom 0.3.4",
  "getrandom 0.4.3",
  "once_cell",
  "serde",
@@ -586,7 +587,7 @@ dependencies = [
  "hyper-util",
  "pin-project-lite",
  "rustls 0.21.12",
- "rustls 0.23.47",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "rustls-pki-types",
  "tokio",
@@ -812,7 +813,7 @@ dependencies = [
  "hyper 1.13.0",
  "hyper-util",
  "pin-project-lite",
- "rustls 0.23.47",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "socket2 0.6.5",
  "tokio",
@@ -2744,7 +2745,7 @@ dependencies = [
  "http 1.6.0",
  "hyper 1.13.0",
  "hyper-util",
- "rustls 0.23.47",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "tokio",
  "tokio-rustls 0.26.6",
@@ -4300,7 +4301,7 @@ dependencies = [
  "quinn-proto",
  "quinn-udp",
  "rustc-hash",
- "rustls 0.23.47",
+ "rustls 0.23.49",
  "socket2 0.6.5",
  "thiserror 2.0.21",
  "tokio",
@@ -4322,7 +4323,7 @@ dependencies = [
  "rand_pcg",
  "ring",
  "rustc-hash",
- "rustls 0.23.47",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "slab",
  "thiserror 2.0.21",
@@ -4579,7 +4580,7 @@ dependencies = [
  "mime_guess",
  "reqwest",
  "rust-embed",
- "rustls 0.23.47",
+ "rustls 0.23.49",
  "serde",
  "serde_json",
  "sha2 0.11.3",
@@ -4620,7 +4621,7 @@ dependencies = [
  "percent-encoding",
  "pin-project-lite",
  "quinn",
- "rustls 0.23.47",
+ "rustls 0.23.49",
  "rustls-pki-types",
  "rustls-platform-verifier",
  "serde",
@@ -4975,9 +4976,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.47"
+version = "0.23.49"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4ac0e747c10d93d873fd4c50b26ef47ad92d1bfb48f6922003bb514070f6e88c"
+checksum = "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f"
 dependencies = [
  "aws-lc-rs",
  "once_cell",
@@ -5021,7 +5022,7 @@ dependencies = [
  "jni",
  "log",
  "once_cell",
- "rustls 0.23.47",
+ "rustls 0.23.49",
  "rustls-native-certs",
  "rustls-platform-verifier-android",
  "rustls-webpki 0.103.17",
@@ -6357,7 +6358,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.4.3",
+ "getrandom 0.3.4",
  "once_cell",
  "rustix",
  "windows-sys 0.61.2",
@@ -6516,7 +6517,7 @@ version = "0.26.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c9cc2678c2cdd569ef8215e2afd7954ada2ae20b4fdd2c5fe6139a3b02d105db"
 dependencies = [
- "rustls 0.23.47",
+ "rustls 0.23.49",
  "tokio",
 ]
 
